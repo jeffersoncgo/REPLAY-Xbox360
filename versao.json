@@ -1,11 +1,11 @@
 {
 	"date": "2026-12-31",
 	"replay": {
-		"version": "0.3.70",
-		"build": 82
+		"version": "0.3.71",
+		"build": 83
 	},
 	"files": 1002,
-	"bytes": 411031638,
+	"bytes": 411060310,
 	"emulators": [
 		{
 			"core": "3dox",
@@ -163,9 +163,9 @@
 			"core": "mame-2003-plus",
 			"file": "emuladores/mame-2003-plus.xex",
 			"name": "Arcade (MAME 2003-Plus)",
-			"version": "0.3.55",
-			"bytes": 31899648,
-			"sha256": "1ff46d8f8af878d66c1e30bf0cc8ebd2e4deb62eea4dddae02490033abefef0e"
+			"version": "0.3.71",
+			"bytes": 31924224,
+			"sha256": "fd02b3e90f36ab5ff18979c805c1cdadaa35e80fa7a777bbff67a3b16fe6dcbb"
 		},
 		{
 			"core": "mgba",
@@ -227,9 +227,9 @@
 			"core": "puae2021",
 			"file": "emuladores/puae2021.xex",
 			"name": "Amiga (PUAE 2021)",
-			"version": "0.3.55",
-			"bytes": 10366976,
-			"sha256": "4bd53818b8948428a58a9d1f749e3dd21945710256e6fd8f6b415577bb84e047"
+			"version": "0.3.71",
+			"bytes": 10371072,
+			"sha256": "9711136065cd76809016225a593d05d1a4c60d6989ae590565e1f4ee52bed6c9"
 		},
 		{
 			"core": "px68k",
