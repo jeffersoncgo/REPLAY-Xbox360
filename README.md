@@ -1,4 +1,4 @@
-<h1 align="center">REPLAY</h1>
+<h1 align="center"><img src="docs/img/marca/replay.png" alt="REPLAY" width="380"></h1>
 
 <p align="center"><b>Todos os seus jogos numa tela só.</b></p>
 
