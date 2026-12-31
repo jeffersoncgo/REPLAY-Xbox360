@@ -10,7 +10,7 @@
 **Versão atual: 0.3.70** (build 82) · 37 emuladores · 31/12/2026
 <!-- /versao -->
 
-Português · [English](README.en.md)
+Português · [English](README.en.md) · Site: **[replay.jcgweb.com.br](https://replay.jcgweb.com.br)**
 
 Este é o repositório oficial do REPLAY, mantido pelo autor, [jeffersoncgo](https://github.com/jeffersoncgo). Aqui ficam os programas prontos para o console, enviados pelo REPLAY Studio a cada versão pública. O código-fonte não está neste repositório.
 
@@ -205,7 +205,7 @@ As duas pastas, `versao.json` e `SHA256SUMS.txt` são escritos pelo REPLAY Studi
 
 ## Autoria e créditos
 
-**REPLAY, feito por [jeffersoncgo](https://github.com/jeffersoncgo).** Contato: jefferson@jcgweb.com.br
+**REPLAY, feito por [jeffersoncgo](https://github.com/jeffersoncgo).** Site: [replay.jcgweb.com.br](https://replay.jcgweb.com.br) · Contato: jefferson@jcgweb.com.br
 
 Do mesmo autor: os Downloads (a loja do REPLAY), o REPLAY Studio, o X360 Framework, o player dos emuladores, o plugin do botão Guide e os descansos de tela Aquário, Neve e Relógio.
 

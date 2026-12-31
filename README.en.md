@@ -10,7 +10,7 @@
 **Current version: 0.3.70** (build 82) · 37 emulators · 2026-12-31
 <!-- /versao -->
 
-[Português](README.md) · English
+[Português](README.md) · English · Site: **[replay.jcgweb.com.br](https://replay.jcgweb.com.br)**
 
 This is the official REPLAY repository, kept by its author, [jeffersoncgo](https://github.com/jeffersoncgo). It holds the programs ready for the console, sent by REPLAY Studio at every public release. The source code is not in this repository.
 
@@ -207,7 +207,7 @@ The two folders, `versao.json` and `SHA256SUMS.txt` are written by REPLAY Studio
 
 ## Authorship and credits
 
-**REPLAY, made by [jeffersoncgo](https://github.com/jeffersoncgo).** Contact: jefferson@jcgweb.com.br
+**REPLAY, made by [jeffersoncgo](https://github.com/jeffersoncgo).** Site: [replay.jcgweb.com.br](https://replay.jcgweb.com.br) · Contact: jefferson@jcgweb.com.br
 
 By the same author: Downloads (REPLAY's store), REPLAY Studio, the X360 Framework, the emulators' player, the Guide button plugin and the screen savers Aquário, Neve and Relógio.
 
