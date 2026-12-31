@@ -1,0 +1,307 @@
+{
+	"date": "2026-12-31",
+	"replay": {
+		"version": "0.3.70",
+		"build": 82
+	},
+	"files": 1002,
+	"bytes": 411031638,
+	"emulators": [
+		{
+			"core": "3dox",
+			"file": "emuladores/3dox.xex",
+			"name": "3DO",
+			"version": "0.3.55",
+			"bytes": 1376256,
+			"sha256": "40e864dff23374b88562d7e1926fa44c3deffec114f6b480f87e46f98c44dbab"
+		},
+		{
+			"core": "atari-800",
+			"file": "emuladores/atari-800.xex",
+			"name": "Atari 800 e 5200",
+			"version": "0.3.55",
+			"bytes": 1769472,
+			"sha256": "71c73024526753ca8e18231687b8a1da087bd60005877e4cf9f50727852da11b"
+		},
+		{
+			"core": "beetle-lynx",
+			"file": "emuladores/beetle-lynx.xex",
+			"name": "Atari Lynx",
+			"version": "0.3.55",
+			"bytes": 1441792,
+			"sha256": "d46980be00a46b41612d73800f21a3a95e18eb1db6889fc699a4c3b28b7da130"
+		},
+		{
+			"core": "beetle-ngp",
+			"file": "emuladores/beetle-ngp.xex",
+			"name": "Neo Geo Pocket",
+			"version": "0.3.55",
+			"bytes": 1417216,
+			"sha256": "0b5b544210436eea3d78682e0eb54b374401c53d73f1463e7d1cef1545cc1f33"
+		},
+		{
+			"core": "beetle-pce",
+			"file": "emuladores/beetle-pce.xex",
+			"name": "PC Engine",
+			"version": "0.3.55",
+			"bytes": 3842048,
+			"sha256": "c97e295c6dced27bc1c7f6e0e7aae0f9e9d2aed78be83f26a35a743d07928c96"
+		},
+		{
+			"core": "beetle-pce-fast",
+			"file": "emuladores/beetle-pce-fast.xex",
+			"name": "PC Engine (rápido)",
+			"version": "0.3.55",
+			"bytes": 3162112,
+			"sha256": "be7fd1ec6a0cee5acaa7da45c8433a257b4567bff8bf59be42876a3d48c4072a"
+		},
+		{
+			"core": "beetle-pce-fx",
+			"file": "emuladores/beetle-pce-fx.xex",
+			"name": "PC-FX",
+			"version": "0.3.55",
+			"bytes": 3051520,
+			"sha256": "bd770260e2d948642a5845af3f7ca074502ed72317300b65f544457e6182a40c"
+		},
+		{
+			"core": "beetle-vb",
+			"file": "emuladores/beetle-vb.xex",
+			"name": "Virtual Boy",
+			"version": "0.3.55",
+			"bytes": 1208320,
+			"sha256": "1f2383e0d8b5be9665fc24b70fdbc4b4299294a285efd46199028c72af59b2ce"
+		},
+		{
+			"core": "beetle-wswan",
+			"file": "emuladores/beetle-wswan.xex",
+			"name": "WonderSwan",
+			"version": "0.3.55",
+			"bytes": 1515520,
+			"sha256": "c981fd35d40b3de60e7d96107a278f90867b09a55a6ecc09c66c92e55acd8d45"
+		},
+		{
+			"core": "blueMSX",
+			"file": "emuladores/blueMSX.xex",
+			"name": "MSX",
+			"version": "0.3.55",
+			"bytes": 2650112,
+			"sha256": "7d45a57587ab1a8e6f0c87c523f2cba936cf7c78e200db720d41ff07ac5df123"
+		},
+		{
+			"core": "cannonball",
+			"file": "emuladores/cannonball.xex",
+			"name": "OutRun",
+			"version": "0.3.55",
+			"bytes": 1249280,
+			"sha256": "a7dc386a902540a515e70eee1532ca22250dd3d2d81764382ec433ca33c029ac"
+		},
+		{
+			"core": "dosbox-pure",
+			"file": "emuladores/dosbox-pure.xex",
+			"name": "DOS",
+			"version": "0.3.55",
+			"bytes": 4931584,
+			"sha256": "590d7f0ee26898106ffd4de8b7f17f314ad7fd8903058ac3c2e8c0c76f0eebe6"
+		},
+		{
+			"core": "fbanext",
+			"file": "emuladores/fbanext.xex",
+			"name": "Arcade (FBANext)",
+			"version": "0.3.55",
+			"bytes": 17604608,
+			"sha256": "b767a19601a54e8ad82230ded851d33585d1b5160cf2a0a71cc2b3cad98f9341"
+		},
+		{
+			"core": "fbneo",
+			"file": "emuladores/fbneo.xex",
+			"name": "Arcade (FinalBurn Neo)",
+			"version": "0.3.55",
+			"bytes": 36220928,
+			"sha256": "cf35e2c27d00d9db9f63e2689cf7f4b13a5ed64896994449af96714c7d1d4561"
+		},
+		{
+			"core": "frodo-c64",
+			"file": "emuladores/frodo-c64.xex",
+			"name": "Commodore 64",
+			"version": "0.3.55",
+			"bytes": 1515520,
+			"sha256": "b7859814b538613a7ddaea4ef3a33b1d3cb6fa8ed372c565d4796c490d2dd940"
+		},
+		{
+			"core": "frodo-c64_sc",
+			"file": "emuladores/frodo-c64_sc.xex",
+			"name": "Commodore 64 (preciso)",
+			"version": "0.3.55",
+			"bytes": 1499136,
+			"sha256": "3c1c193e40acfdec5203ad2fd625b312f776bac26e5631ce3fcc45102ba1627c"
+		},
+		{
+			"core": "fuse",
+			"file": "emuladores/fuse.xex",
+			"name": "ZX Spectrum",
+			"version": "0.3.55",
+			"bytes": 2375680,
+			"sha256": "cc057c5a7713b0eabea4b2e1fb864f9601d47d2afa32784a63151a631c134e73"
+		},
+		{
+			"core": "Gambatte",
+			"file": "emuladores/Gambatte.xex",
+			"name": "Game Boy",
+			"version": "0.3.55",
+			"bytes": 2527232,
+			"sha256": "462fa89a7c6c124d654bc7f9c1ccf6853330ec1e1eefb9c840e6eaf26edf4360"
+		},
+		{
+			"core": "Genesis-Plus-GX",
+			"file": "emuladores/Genesis-Plus-GX.xex",
+			"name": "Mega Drive, Master System e Sega CD",
+			"version": "0.3.55",
+			"bytes": 5595136,
+			"sha256": "21e84f4b0478cb0b803888c0b371254da39fb9587b74c516eb12bdb9f1c296cf"
+		},
+		{
+			"core": "mame-2003-plus",
+			"file": "emuladores/mame-2003-plus.xex",
+			"name": "Arcade (MAME 2003-Plus)",
+			"version": "0.3.55",
+			"bytes": 31899648,
+			"sha256": "1ff46d8f8af878d66c1e30bf0cc8ebd2e4deb62eea4dddae02490033abefef0e"
+		},
+		{
+			"core": "mgba",
+			"file": "emuladores/mgba.xex",
+			"name": "Game Boy Advance (mGBA)",
+			"version": "0.3.55",
+			"bytes": 2797568,
+			"sha256": "5be9043ad60507e1152993d43b37d49203b33ebfda78c384781b738499c9420e"
+		},
+		{
+			"core": "Nestopia",
+			"file": "emuladores/Nestopia.xex",
+			"name": "Nintendo (NES)",
+			"version": "0.3.55",
+			"bytes": 5623808,
+			"sha256": "884c42c70d2a408fa9cb3af392b06c2c7bba1c43d8db0a7a49a94eefcc5ff579"
+		},
+		{
+			"core": "pcsxr-360",
+			"file": "emuladores/pcsxr-360.xex",
+			"name": "PlayStation",
+			"version": "0.3.55",
+			"bytes": 2990080,
+			"sha256": "bd9f77b31c1c61bfa5ae832de89b57b167123f0f9dd00cd8907b2dedb92f78c2"
+		},
+		{
+			"core": "picodrive",
+			"file": "emuladores/picodrive.xex",
+			"name": "Sega 32X",
+			"version": "0.3.55",
+			"bytes": 2621440,
+			"sha256": "bbaca64cb622eef7a2133ab886982d9c54aa0bbf5d1092e03ba999886a66d0a7"
+		},
+		{
+			"core": "ppsspp",
+			"file": "emuladores/ppsspp.xex",
+			"name": "PSP",
+			"version": "0.3.55",
+			"bytes": 17846272,
+			"sha256": "84261bccd65f4fc77681c7b8da3b403e6b98b4d45b26d581867c4faf55ff1c36"
+		},
+		{
+			"core": "prboom",
+			"file": "emuladores/prboom.xex",
+			"name": "Doom",
+			"version": "0.3.55",
+			"bytes": 4026368,
+			"sha256": "5d0aebf9aeff440b89d8013054b32eafb742069d2f953072f959a8ed35d072f2"
+		},
+		{
+			"core": "puae",
+			"file": "emuladores/puae.xex",
+			"name": "Amiga (PUAE)",
+			"version": "0.3.55",
+			"bytes": 13197312,
+			"sha256": "b44665ca4d81b57fa6cd3ce459020f561756648e99a1ffdbcf7b210c8b424195"
+		},
+		{
+			"core": "puae2021",
+			"file": "emuladores/puae2021.xex",
+			"name": "Amiga (PUAE 2021)",
+			"version": "0.3.55",
+			"bytes": 10366976,
+			"sha256": "4bd53818b8948428a58a9d1f749e3dd21945710256e6fd8f6b415577bb84e047"
+		},
+		{
+			"core": "px68k",
+			"file": "emuladores/px68k.xex",
+			"name": "Sharp X68000",
+			"version": "0.3.55",
+			"bytes": 4366336,
+			"sha256": "e3f2af81f9f893b743016555326a77fbc3c3de46dfe65cf6d57e3139f8e72022"
+		},
+		{
+			"core": "scummvm",
+			"file": "emuladores/scummvm.xex",
+			"name": "ScummVM",
+			"version": "0.3.55",
+			"bytes": 42029056,
+			"sha256": "f28c6198de0b6d3aa2fa5a29e750f38169f38a43840719a083ecdc477a0c96f6"
+		},
+		{
+			"core": "Snes9x",
+			"file": "emuladores/Snes9x.xex",
+			"name": "Super Nintendo (Snes9x)",
+			"version": "0.3.55",
+			"bytes": 4407296,
+			"sha256": "943fb11220c4bed7ec228300ac3d9276d8712c87a41893d70fc94a7092a53fd7"
+		},
+		{
+			"core": "Snes9x2010",
+			"file": "emuladores/Snes9x2010.xex",
+			"name": "Super Nintendo (Snes9x 2010)",
+			"version": "0.3.55",
+			"bytes": 3334144,
+			"sha256": "d4ae65ed7e1c6d23be3dd6f551ffc3df27678c24d47d58d18e316f5a05e00b86"
+		},
+		{
+			"core": "stella2014",
+			"file": "emuladores/stella2014.xex",
+			"name": "Atari 2600",
+			"version": "0.3.55",
+			"bytes": 3104768,
+			"sha256": "7bc4da7b20dd78d2dbd97e1e3878ec4e3e7550b19e41b88b4d0315151257ed5a"
+		},
+		{
+			"core": "tyrquake",
+			"file": "emuladores/tyrquake.xex",
+			"name": "Quake",
+			"version": "0.3.55",
+			"bytes": 1884160,
+			"sha256": "9530d5c18b080f255b27ca6f981005b3685689ed0026fabc913d58301728a7ba"
+		},
+		{
+			"core": "vba-next",
+			"file": "emuladores/vba-next.xex",
+			"name": "Game Boy Advance (VBA Next)",
+			"version": "0.3.55",
+			"bytes": 1576960,
+			"sha256": "265272a61783e5063e9c671ca3c9c49d03116bed785e94f6d39fde4efca129a3"
+		},
+		{
+			"core": "xbox64",
+			"file": "emuladores/xbox64.xex",
+			"name": "Nintendo 64",
+			"version": "0.3.55",
+			"bytes": 6565888,
+			"sha256": "197ff28ff1c1bdeb69f228b6193a878b796ed9ebcb233828b3ef179e8060ca9f"
+		},
+		{
+			"core": "yabasanshiro",
+			"file": "emuladores/yabasanshiro.xex",
+			"name": "Saturn",
+			"version": "0.3.55",
+			"bytes": 6955008,
+			"sha256": "4c86aaeac1c17ce5f70fa11384e90d8cef53df6bbf5b2883e41744ca384aeed3"
+		}
+	]
+}

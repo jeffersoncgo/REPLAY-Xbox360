@@ -1,0 +1,71 @@
+O REPLAY existe graças ao trabalho de muita gente. Obrigado a todos.
+
+# REPLAY
+REPLAY, feito por jeffersoncgo.
+github.com/jeffersoncgo
+Contato: jefferson@jcgweb.com.br
+Do mesmo autor: os Downloads (a loja do REPLAY), o REPLAY Studio, o X360 Framework, o plugin do botão Guide e os descansos de tela Aquário, Neve e Relógio.
+
+# EMULADORES
+Os emuladores do REPLAY são programas do próprio REPLAY, feitos por jeffersoncgo (github.com/jeffersoncgo): cada um junta um núcleo ao player do REPLAY e ao X360 Framework, do mesmo autor. No jogo, BACK + START > Sobre mostra o crédito de cada um.
+O player do REPLAY conversa com os núcleos pela interface do Libretro (libretro.h, licença MIT).
+Os núcleos são do projeto Libretro (libretro.com). Menos os de PSP e ZX Spectrum, eles vêm das fontes do Salvia, de danibiker, que os adaptou ao Xbox 360 (github.com/danibiker/Salvia, licença GNU AGPL v3), com mudanças do REPLAY.
+O trabalho em que cada um se baseia, e sua licença:
+
+3DO: 3dox (Opera, FreeDO), adaptado do trabalho de Lantus. LGPL, uso não comercial
+Amiga: PUAE, UAE Team. GPL v2
+Arcade: FinalBurn Neo, Team FBNeo. Uso não comercial
+Arcade: FBANext, do repositório de magicseb. Uso não comercial
+Arcade: MAME 2003-Plus, MAMEdev e equipe. Uso não comercial
+Atari 2600: Stella 2014, Stephen Anthony, Bradford Mott e outros. GPL v2
+Atari 800 e 5200: Atari800, Petr Stehlik. GPL v2 ou posterior
+Atari Lynx: Beetle Lynx, K. Wilkins e Mednafen Team. zlib e GPL v2
+Commodore 64: Frodo, equipe do Frodo. GPL v2
+Doom: PrBoom, Florian Schulze. GPL v2
+DOS: DOSBox Pure, DOSBox Team e Psyraven. GPL v2
+Flash: flashpoint-xenon, de miguelzinn0132, com o Ruffle (ruffle.rs) e o vulkan4xenon. GPL v2, MIT e Apache 2.0
+Game Boy: Gambatte, Sinamas. GPL v2
+Game Boy Advance: mGBA, endrift. MPL 2.0
+Game Boy Advance: VBA Next, Forgotten, VBA-M Team e Squarepusher. GPL v2
+Mega Drive, Master System, Sega CD: Genesis Plus GX, Charles McDonald e Eke-Eke. Uso não comercial
+MSX: blueMSX, Daniel Vik. GPL v2
+Neo Geo Pocket: Beetle NeoPop, neopop_uk e Mednafen Team. GPL v2 ou posterior
+Nintendo: Nestopia, Martin Freij, R. Danbrook e Rupert Carmichael. GPL v2 ou posterior
+Nintendo 64: xbox64, adaptado do Wii64 com melhorias do GLideN64. GPL v2
+OutRun: Cannonball, Chris White. Uso não comercial
+PC Engine e PC-FX: Beetle PCE e PC-FX, Mednafen Team. GPL v2 ou posterior
+PlayStation: PCSXR-360, do repositório de Wolf3s, sobre o trabalho do PCSX Team. GPL v2
+PSP: PPSSPP, Henrik Rydgård e equipe do PPSSPP, levado ao Xbox 360 pelo REPLAY. GPL v2 ou posterior
+Quake: TyrQuake, Kevin Shanahan. GPL v2 ou posterior
+Saturn: YabaSanshiro, Guillaume Duhammel, Theo Berkau, Anders Montonen e devmiyax. GPL v2 ou posterior
+ScummVM: equipe do ScummVM. GPL v3 ou posterior
+Sega 32X: PicoDrive, notaz, fdave e irixxxx. Uso não comercial
+Sharp X68000: PX68k, hissorii. Uso não comercial
+Super Nintendo: Snes9x e Snes9x 2010, Snes9x Team e Squarepusher. Uso não comercial
+Virtual Boy e WonderSwan: Beetle VB e WonderSwan, Dox e Mednafen Team. GPL v2 ou posterior
+ZX Spectrum: Fuse, Philip Kendall e equipe do Fuse. GPL v2 ou posterior
+
+# VISUAL
+O visual padrão se baseia no tema ARTFLIX, de Alekfull, criado para o RetroBat. Uso não comercial, com crédito.
+O tema está em github.com/fagnerpc/Alekfull-ARTFLIX.
+Fontes DejaVu, da equipe DejaVu e da Bitstream. As fontes do tema têm as suas próprias licenças.
+
+# CAPAS, VÍDEOS E TEXTOS DOS JOGOS
+ScreenScraper (screenscraper.fr), feito pela sua comunidade.
+TheGamesDB (thegamesdb.net), feito pela sua comunidade.
+IGDB (igdb.com), da Twitch.
+Jogos de Flash, com textos e imagens: Flashpoint Archive (flashpointarchive.org), feito pela sua comunidade.
+Libretro Thumbnails e Libretro Database (github.com/libretro/libretro-database). Creative Commons BY-SA 4.0
+Nomes, marcas, logotipos e capas de jogos continuam sendo dos seus donos.
+
+# O QUE FAZ O PROGRAMA FUNCIONAR
+xsdk, de Mena, com partes do libxenon e do Xenia. Licenças MIT e BSD
+X360 Framework, a base do REPLAY
+FFmpeg 7.1.1 (ffmpeg.org). GNU LGPL 2.1 ou posterior
+mbedTLS. Licença Apache 2.0
+SQLite, stb_image e stb_truetype. Domínio público
+yyjson, de YaoYuan. Licença MIT
+Lua, de Lua.org, PUC-Rio. Licença MIT
+newlib, da Red Hat e outros. Licenças do tipo BSD
+
+Os textos completos das licenças estão na pasta assets/licenses do REPLAY.

@@ -1,0 +1,18 @@
+<theme>
+	<formatVersion>4</formatVersion>
+	<!-- Replay's own system text (pt-BR), used in place of the theme's custom.xml for this system. -->
+	<view name="system">
+		<text name="info1" extra="true" lang="PT">
+			<text>Versão colorida do portátil da Bandai, lançada em dezembro de 2000 exclusivamente no Japão. Trouxe tela LCD maior, quatro vezes mais memória RAM e retrocompatibilidade total, recebendo conversões marcantes da série Final Fantasy.</text>
+		</text>
+		<text name="info2" extra="true">
+			<text>WonderSwan Color</text>
+		</text>
+		<text name="info3" extra="true">
+			<text>2000</text>
+		</text>
+		<text name="info4" extra="true">
+			<text>Bandai</text>
+		</text>
+	</view>
+</theme>

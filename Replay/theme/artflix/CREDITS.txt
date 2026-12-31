@@ -1,0 +1,7 @@
+ARTFLIX theme by Alekfull (www.facebook.com/alekfull.arcade).
+
+These pictures, texts and fonts are copied unchanged from the ARTFLIX theme for RetroBat / EmulationStation, under the author's
+license: share and duplicate as it is, with credit to the creator, non-commercial use. They are not part of the Replay
+source code.
+The launcher's own screen layout (Replay) is a separate work that merely reads these files.
+Fonts: polan.otf, texgyre.otf (TeX Gyre) and Circular Std Book.ttf / Black.ttf and players.ttf keep their own licenses.

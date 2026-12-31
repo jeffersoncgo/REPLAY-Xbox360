@@ -1,0 +1,18 @@
+<theme>
+	<formatVersion>4</formatVersion>
+	<!-- Replay's own system text (pt-BR), used in place of the theme's custom.xml for this system. -->
+	<view name="system">
+		<text name="info1" extra="true" lang="PT">
+			<text>Console de 16 bits lançado pela Nintendo em novembro de 1990 no Japão como Super Famicom. Ficou marcado pelos recursos gráficos Modo 7, chip sonoro da Sony e uma biblioteca histórica de clássicos como Super Mario World.</text>
+		</text>
+		<text name="info2" extra="true">
+			<text>Super Nintendo</text>
+		</text>
+		<text name="info3" extra="true">
+			<text>1990</text>
+		</text>
+		<text name="info4" extra="true">
+			<text>Nintendo</text>
+		</text>
+	</view>
+</theme>

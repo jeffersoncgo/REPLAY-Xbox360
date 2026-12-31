@@ -1,0 +1,18 @@
+<theme>
+	<formatVersion>4</formatVersion>
+	<!-- Replay's own system text (pt-BR), used in place of the theme's custom.xml for this system. -->
+	<view name="system">
+		<text name="info1" extra="true" lang="PT">
+			<text>Portátil monocromático de 16 bits lançado pela Bandai em março de 1999 no Japão. Desenvolvido com o criador do Game Boy, destaca-se pela autonomia de 40 horas com uma pilha AA e por permitir jogar na vertical ou horizontal.</text>
+		</text>
+		<text name="info2" extra="true">
+			<text>WonderSwan</text>
+		</text>
+		<text name="info3" extra="true">
+			<text>1999</text>
+		</text>
+		<text name="info4" extra="true">
+			<text>Bandai</text>
+		</text>
+	</view>
+</theme>
