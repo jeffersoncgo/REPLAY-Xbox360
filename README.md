@@ -146,9 +146,9 @@ Números medidos num Xbox 360 de verdade, não num PC. Um jogo de 60 fps tem 16,
 
 | Console | Jogo | Velocidade | Tempo por quadro |
 |---|---|---|---|
-| PSP | God of War: Chains of Olympus (luta com três inimigos, imagem no dobro do tamanho do PSP) | 60 fps | |
-| PlayStation | Crash Bandicoot: Warped | 60 fps | 7 a 11 ms |
-| PlayStation | Alundra | 60 fps | 6,1 a 6,7 ms |
+| PSP | God of War: Chains of Olympus | 60 fps | 10,4 ms |
+| PlayStation | Crash Bandicoot: Warped | 60 fps | 11 ms |
+| PlayStation | Alundra | 60 fps | 6,7 ms |
 | Nintendo 64 | Super Mario 64 | 60 fps | 6,3 ms |
 | Nintendo 64 | Mario Kart 64 | 60 fps | 7,5 ms |
 | Nintendo 64 | Star Fox 64 | 60 fps | 10,4 ms |
@@ -156,10 +156,13 @@ Números medidos num Xbox 360 de verdade, não num PC. Um jogo de 60 fps tem 16,
 | Saturn | Burning Rangers | 60 fps | 7,4 ms |
 | Saturn | Radiant Silvergun | 60 fps | 7,9 ms |
 | Saturn | Panzer Dragoon II Zwei | 60 fps | 9,5 ms |
-| Arcade | OutRun | 60 fps | 5,5 a 12 ms |
-| Amiga 500 | Lotus Turbo Challenge 2 | 50 fps | 5,1 ms |
-| Amiga 500 | Speedball 2 | 50 fps | 5,4 ms |
-| Amiga 500 | Turrican | 50 fps | 6,5 ms |
+| Arcade | OutRun | 60 fps | 12 ms |
+| Amiga | Lotus Turbo Challenge 2 | 50 fps | 6,2 ms |
+| Amiga | Speedball 2 | 50 fps | 5,4 ms |
+| Amiga | Turrican | 50 fps | 6,5 ms |
+| Amiga | Empire Soccer (Amiga 500) | 50 fps | 9,9 ms |
+
+Os jogos de Amiga da tabela são europeus (PAL), que no Amiga rodam a 50 quadros por segundo: 50 fps é a velocidade cheia deles, e cada quadro tem 20 ms.
 
 Média por console, todos a 60 fps: Game Gear 1,2 ms · Game Boy 1,3 · Master System 1,5 · Game Boy Color 1,6 · Atari 2600 1,9 · PC Engine 3,5 · Nintendo (NES) 5,5 · Mega Drive 5,5 · Super Nintendo 5,7 · Sega 32X 6,6 · Game Boy Advance 10,0.
 
