@@ -182,6 +182,12 @@ Você precisa de um Xbox 360 com RGH ou JTAG e de um HD interno ou USB com espa�
 
 Para conferir o que baixou, [`SHA256SUMS.txt`](SHA256SUMS.txt) traz o SHA-256 de cada arquivo.
 
+### Capa para a Aurora
+
+Se você abre o REPLAY pela Aurora, esta capa deixa ele com cara de jogo na sua lista. Baixe a imagem e escolha ela como capa do REPLAY na Aurora.
+
+<a href="docs/img/aurora/replay-capa-aurora.jpg"><img src="docs/img/aurora/replay-capa-aurora.jpg" width="360" alt="Capa do REPLAY para a Aurora"></a>
+
 ## Perguntas
 
 **É de graça?** Sim. O REPLAY é gratuito e sem fins comerciais.

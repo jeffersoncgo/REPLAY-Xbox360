@@ -184,6 +184,12 @@ You need an Xbox 360 with RGH or JTAG and an internal or USB hard disk with room
 
 To check what you downloaded, [`SHA256SUMS.txt`](SHA256SUMS.txt) has the SHA-256 of every file.
 
+### Cover for Aurora
+
+If you open REPLAY from Aurora, this cover makes it look like a game in your list. Download the picture and set it as REPLAY's cover in Aurora.
+
+<a href="docs/img/aurora/replay-capa-aurora.jpg"><img src="docs/img/aurora/replay-capa-aurora.jpg" width="360" alt="REPLAY cover for Aurora"></a>
+
 ## Questions
 
 **Is it free?** Yes. REPLAY is free and non-commercial.
