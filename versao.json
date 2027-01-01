@@ -203,9 +203,9 @@
 			"core": "ppsspp",
 			"file": "emuladores/ppsspp.xex",
 			"name": "PSP",
-			"version": "0.3.79",
+			"version": "0.3.80",
 			"bytes": 17854464,
-			"sha256": "d0f6acd6b5ce29457cdb778bb63746ed63bb65a90174bd96158c55aa6f75a8ed"
+			"sha256": "ae7c01d283df8d36d29bb8945cb0a88a1c61dab4168b042bbc4e903b07209f8f"
 		},
 		{
 			"core": "prboom",
