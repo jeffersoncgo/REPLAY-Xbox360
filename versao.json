@@ -5,7 +5,7 @@
 		"build": 89
 	},
 	"files": 1608,
-	"bytes": 605289529,
+	"bytes": 605244473,
 	"emulators": [
 		{
 			"core": "3dox",
@@ -203,9 +203,9 @@
 			"core": "ppsspp",
 			"file": "emuladores/ppsspp.xex",
 			"name": "PSP",
-			"version": "0.3.78",
-			"bytes": 17899520,
-			"sha256": "835f89abbe572ff16773199fcc0b078416698960b7dce841c0678657cab993af"
+			"version": "0.3.79",
+			"bytes": 17854464,
+			"sha256": "d0f6acd6b5ce29457cdb778bb63746ed63bb65a90174bd96158c55aa6f75a8ed"
 		},
 		{
 			"core": "prboom",

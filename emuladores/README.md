@@ -34,7 +34,7 @@ Nenhum jogo e nenhuma BIOS de console acompanham os emuladores.
 | PC Engine (rápido) | PC Engine, PC Engine CD | Beetle PCE, Mednafen Team | GPL v2 ou posterior | `beetle-pce-fast.xex` | 3,0 MB |
 | PC-FX | PC-FX | Beetle PC-FX, Mednafen Team | GPL v2 ou posterior | `beetle-pce-fx.xex` | 2,9 MB |
 | PlayStation | PlayStation | PCSXR-360, do repositório de Wolf3s, sobre o trabalho do PCSX Team | GPL v2 | `pcsxr-360.xex` | 2,9 MB |
-| PSP | PSP | PPSSPP, Henrik Rydgård e equipe do PPSSPP, levado ao Xbox 360 pelo REPLAY | GPL v2 ou posterior | `ppsspp.xex` | 17,1 MB |
+| PSP | PSP | PPSSPP, Henrik Rydgård e equipe do PPSSPP, levado ao Xbox 360 pelo REPLAY | GPL v2 ou posterior | `ppsspp.xex` | 17,0 MB |
 | Quake | Quake | TyrQuake, Kevin Shanahan | GPL v2 ou posterior | `tyrquake.xex` | 1,8 MB |
 | Saturn | Sega Saturn | YabaSanshiro, Guillaume Duhammel, Theo Berkau, Anders Montonen e devmiyax | GPL v2 ou posterior | `yabasanshiro.xex` | 6,6 MB |
 | ScummVM | ScummVM | ScummVM, equipe do ScummVM | GPL v3 ou posterior | `scummvm.xex` | 40,1 MB |
