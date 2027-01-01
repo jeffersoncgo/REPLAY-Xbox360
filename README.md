@@ -12,6 +12,8 @@
 
 Português · [English](README.en.md) · Site: **[replay.jcgweb.com.br](https://replay.jcgweb.com.br)**
 
+<p align="center"><a href="https://chat.whatsapp.com/IZCbadrccLsJng9hiUmrIn"><img src="docs/img/icones/whatsapp.svg" width="20" height="20" alt="" align="top"> <b>Grupo no WhatsApp</b></a> &nbsp;·&nbsp; <a href="https://t.me/+LmuCqUzmQmdkNzQx"><img src="docs/img/icones/telegram.svg" width="20" height="20" alt="" align="top"> <b>Grupo no Telegram</b></a></p>
+
 Este é o repositório oficial do REPLAY, mantido pelo autor, [jeffersoncgo](https://github.com/jeffersoncgo). Aqui ficam os programas prontos para o console, enviados pelo REPLAY Studio a cada versão pública. O código-fonte não está neste repositório.
 
 ## Índice
@@ -190,6 +192,8 @@ Para conferir o que baixou, [`SHA256SUMS.txt`](SHA256SUMS.txt) traz o SHA-256 de
 
 **Vem com jogos?** Não. Nem jogos, nem BIOS de console.
 
+**Onde tiro dúvidas?** Nos grupos do REPLAY: [WhatsApp](https://chat.whatsapp.com/IZCbadrccLsJng9hiUmrIn) e [Telegram](https://t.me/+LmuCqUzmQmdkNzQx).
+
 **Ele substitui a Aurora?** Não precisa. O REPLAY abre como qualquer programa e pode conviver com a Aurora. Se quiser, o ajuste "Abrir o REPLAY ao ligar o Xbox" faz dele a tela inicial.
 
 **O que acontece com os saves ao atualizar um emulador?** Nada. Jogos, saves e ajustes ficam como estão quando um emulador é atualizado ou removido.
@@ -208,7 +212,7 @@ As duas pastas, `versao.json` e `SHA256SUMS.txt` são escritos pelo REPLAY Studi
 
 ## Autoria e créditos
 
-**REPLAY, feito por [jeffersoncgo](https://github.com/jeffersoncgo).** Site: [replay.jcgweb.com.br](https://replay.jcgweb.com.br) · Contato: jefferson@jcgweb.com.br
+**REPLAY, feito por [jeffersoncgo](https://github.com/jeffersoncgo).** Site: [replay.jcgweb.com.br](https://replay.jcgweb.com.br) · Contato: jefferson@jcgweb.com.br · Grupos: [WhatsApp](https://chat.whatsapp.com/IZCbadrccLsJng9hiUmrIn) e [Telegram](https://t.me/+LmuCqUzmQmdkNzQx)
 
 Do mesmo autor: os Downloads (a loja do REPLAY), o REPLAY Studio, o X360 Framework, o player dos emuladores, o plugin do botão Guide e os descansos de tela Aquário, Neve e Relógio.
 

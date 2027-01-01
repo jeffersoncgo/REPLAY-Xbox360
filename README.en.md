@@ -12,6 +12,8 @@
 
 [Português](README.md) · English · Site: **[replay.jcgweb.com.br](https://replay.jcgweb.com.br)**
 
+<p align="center"><a href="https://chat.whatsapp.com/IZCbadrccLsJng9hiUmrIn"><img src="docs/img/icones/whatsapp.svg" width="20" height="20" alt="" align="top"> <b>WhatsApp group</b></a> &nbsp;·&nbsp; <a href="https://t.me/+LmuCqUzmQmdkNzQx"><img src="docs/img/icones/telegram.svg" width="20" height="20" alt="" align="top"> <b>Telegram group</b></a></p>
+
 This is the official REPLAY repository, kept by its author, [jeffersoncgo](https://github.com/jeffersoncgo). It holds the programs ready for the console, sent by REPLAY Studio at every public release. The source code is not in this repository.
 
 REPLAY's screens are in Brazilian Portuguese, so the pictures below show Portuguese text.
@@ -192,6 +194,8 @@ To check what you downloaded, [`SHA256SUMS.txt`](SHA256SUMS.txt) has the SHA-256
 
 **Does it come with games?** No. No games and no console BIOS.
 
+**Where can I ask questions?** In the REPLAY groups (in Portuguese): [WhatsApp](https://chat.whatsapp.com/IZCbadrccLsJng9hiUmrIn) and [Telegram](https://t.me/+LmuCqUzmQmdkNzQx).
+
 **Does it replace Aurora?** It does not have to. REPLAY opens like any program and can live alongside Aurora. If you want, the setting "Abrir o REPLAY ao ligar o Xbox" makes it the home screen.
 
 **What happens to saves when an emulator is updated?** Nothing. Games, saves and settings stay as they are when an emulator is updated or removed.
@@ -210,7 +214,7 @@ The two folders, `versao.json` and `SHA256SUMS.txt` are written by REPLAY Studio
 
 ## Authorship and credits
 
-**REPLAY, made by [jeffersoncgo](https://github.com/jeffersoncgo).** Site: [replay.jcgweb.com.br](https://replay.jcgweb.com.br) · Contact: jefferson@jcgweb.com.br
+**REPLAY, made by [jeffersoncgo](https://github.com/jeffersoncgo).** Site: [replay.jcgweb.com.br](https://replay.jcgweb.com.br) · Contact: jefferson@jcgweb.com.br · Groups: [WhatsApp](https://chat.whatsapp.com/IZCbadrccLsJng9hiUmrIn) and [Telegram](https://t.me/+LmuCqUzmQmdkNzQx)
 
 By the same author: Downloads (REPLAY's store), REPLAY Studio, the X360 Framework, the emulators' player, the Guide button plugin and the screen savers Aquário, Neve and Relógio.
 
