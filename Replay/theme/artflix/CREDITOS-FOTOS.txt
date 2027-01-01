@@ -1,0 +1,70 @@
+﻿REPLAY: fotos usadas nas molduras de TV e nos fundos dos consoles
+
+As molduras e os fundos são arte do REPLAY. Parte deles usa fotos de aparelhos publicadas na Wikimedia Commons.
+Abaixo, cada foto com autor e licença, como a Commons informa (lido em 31/12/2026).
+As imagens do REPLAY feitas a partir de fotos CC BY-SA são oferecidas sob a mesma licença da foto.
+
+Fotos com licença Creative Commons (38)
+
+- actionmax: "Action-Max-System.jpg", de Evan-Amos. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3AAction-Max-System.jpg
+- adam: "Coleco-ADAM-computer-with-parts (edit).jpg", de Akbkuku. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0). https://commons.wikimedia.org/wiki/File%3AColeco-ADAM-computer-with-parts_(edit).jpg
+- amiga1200: "Commodore Amiga A1200.jpg", de Jcassara86. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). https://commons.wikimedia.org/wiki/File%3ACommodore_Amiga_A1200.jpg
+- amiga4000: "Amiga 4000 (2319887178).jpg", de Marcin Wichary. CC BY 2.0 (https://creativecommons.org/licenses/by/2.0). https://commons.wikimedia.org/wiki/File%3AAmiga_4000_(2319887178).jpg
+- amiga500: "Commodore Amiga 500+.jpg", de Ajne01. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). https://commons.wikimedia.org/wiki/File%3ACommodore_Amiga_500%2B.jpg
+- amiga500b: "Amiga500 system.jpg", de Bill Bertram. CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5). https://commons.wikimedia.org/wiki/File%3AAmiga500_system.jpg
+- arcadia: "Emerson-Arcadia-2001.png", de Evan-Amos. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3AEmerson-Arcadia-2001.png
+- archimedes: "Acorn Archimedes A3000 Computer Main Unit.jpg", de Binarysequence. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3AAcorn_Archimedes_A3000_Computer_Main_Unit.jpg
+- arduboy: "Arduboy.png", de Gareth Halfacree. CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0). https://commons.wikimedia.org/wiki/File%3AArduboy.png
+- astrocade: "Bally-Arcade-Console.png", de Evan-Amos. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3ABally-Arcade-Console.png
+- atom: "Acorn Atom.jpg", de Jamesfcarter. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). https://commons.wikimedia.org/wiki/File%3AAcorn_Atom.jpg
+- c128: "Commodore-128.jpg", de Evan-Amos. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3ACommodore-128.jpg
+- camplynx: "Camputers Lynx 48k (transparent background).png", de Ubcule, a partir de Camputers_Lynx_48k.JPG. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3ACamputers_Lynx_48k_(transparent_background).png
+- coco: "TRS-80 Color Computer 1 4x3.jpg", de Bilby. CC BY 3.0 (https://creativecommons.org/licenses/by/3.0). https://commons.wikimedia.org/wiki/File%3ATRS-80_Color_Computer_1_4x3.jpg
+- cplus4: "Commodore Plus-4.jpg", de Jumbo1435. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3ACommodore_Plus-4.jpg
+- crvision: "CreatiVision-Console-Set.png", de Evan-Amos. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3ACreatiVision-Console-Set.png
+- dragon32: "Dragon 32.jpg", de Liftarn (foto) e Bill Bertram (edição). CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0). https://commons.wikimedia.org/wiki/File%3ADragon_32.jpg
+- electron: "Acorn Electron 4x3.jpg", de Bilby. CC BY 3.0 (https://creativecommons.org/licenses/by/3.0). https://commons.wikimedia.org/wiki/File%3AAcorn_Electron_4x3.jpg
+- fm7: "FM-New7, May 2013.jpg", de JCCyC. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3AFM-New7%2C_May_2013.jpg
+- n64dd: "64DD-Attached.png", de Evan-Amos. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3A64DD-Attached.png
+- odyssey2: "Magnavox-Odyssey-2-Console-Set.jpg", de Evan-Amos. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3AMagnavox-Odyssey-2-Console-Set.jpg
+- oric2: "Oric Atmos-CnAM 43734-IMG 5382-white.jpg", de Rama. CC BY-SA 3.0 fr (https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en). https://commons.wikimedia.org/wiki/File%3AOric_Atmos-CnAM_43734-IMG_5382-white.jpg
+- p2000t: "Philips P2000T.jpg", de Superandi73. CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en). https://commons.wikimedia.org/wiki/File%3APhilips_P2000T.jpg
+- pc98: "PC-9801-1st-001.jpg", de MH0301. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). https://commons.wikimedia.org/wiki/File%3APC-9801-1st-001.jpg
+- pet: "Commodore PET2001.jpg", de Tomislav Medak (foto) e Bill Bertram (edição). CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3ACommodore_PET2001.jpg
+- ps5: "PlayStation 5 and DualSense with transparent background (cropped).png", de Soberian (retoque) e Osh33m (foto original). CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). https://commons.wikimedia.org/wiki/File%3APlayStation_5_and_DualSense_with_transparent_background_(cropped).png
+- pv1000: "Casio-PV1000-Console-Set.png", de Evan-Amos. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3ACasio-PV1000-Console-Set.png
+- samcoupe: "SAM Coupé (white bg and shadow).jpg", de Simon Owen. CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/). https://commons.wikimedia.org/wiki/File%3ASAM_Coup%C3%A9_(white_bg_and_shadow).jpg
+- satellaview: "Sistema Satellaview.png", de Muband (imagem original), Wikidre, Vircum, Master Thief Garrett e Thibbs (tradução e edição). CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3ASistema_Satellaview.png
+- spectravideo: "Spectravideo SV 318 with cartridge.jpg", de Vogler. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). https://commons.wikimedia.org/wiki/File%3ASpectravideo_SV_318_with_cartridge.jpg
+- thomson: "Thomson TO8D.jpg", de Xavier Caré / Wikimedia Commons. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3AThomson_TO8D.jpg
+- ti99: "Texas Instruments TI-99 4A (ubt).JPG", de Tomasz Sienicki. CC BY 3.0 (https://creativecommons.org/licenses/by/3.0). https://commons.wikimedia.org/wiki/File%3ATexas_Instruments_TI-99_4A_(ubt).JPG
+- uzebox: "Uzebox.jpg", de Uze/Belogic. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3AUzebox.jpg
+- vc4000: "VC-4000-Console-Set.png", de Evan-Amos. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3AVC-4000-Console-Set.png
+- vg5k: "Vg5000.jpg", de Vg5000. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0). https://commons.wikimedia.org/wiki/File%3AVg5000.jpg
+- x1: "Sharp X1 computer set.jpg", de Darklanlan. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0). https://commons.wikimedia.org/wiki/File%3ASharp_X1_computer_set.jpg
+- xegs: "Atari XEGS.jpg", de Bilby. CC BY 3.0 (https://creativecommons.org/licenses/by/3.0). https://commons.wikimedia.org/wiki/File%3AAtari_XEGS.jpg
+- zx81: "Sinclair-ZX81.png", de Evan-Amos. CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). https://commons.wikimedia.org/wiki/File%3ASinclair-ZX81.png
+
+Fotos em domínio público ou CC0 (21)
+
+- apfm1000: "APF-MP1000-Console-FL.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3AAPF-MP1000-Console-FL.jpg
+- aquarius: "Mattel-Aquarius-Computer-FL.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3AMattel-Aquarius-Computer-FL.jpg
+- bbcmicro: "A BBC microcomputer.jpg", de Robert-brook. CC0. https://commons.wikimedia.org/wiki/File%3AA_BBC_microcomputer.jpg
+- c20: "Commodore-VIC-20-FL.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3ACommodore-VIC-20-FL.jpg
+- casloopy: "Casio-Loopy-Console-Set.png", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3ACasio-Loopy-Console-Set.png
+- cdi: "Philips-CDi-220-wController-FL.png", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3APhilips-CDi-220-wController-FL.png
+- fmtowns: "FM-Towns-Marty-Console-Set.png", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3AFM-Towns-Marty-Console-Set.png
+- gamecom: "GameCom-Handheld.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3AGameCom-Handheld.jpg
+- gamepock: "Epoch-Game-Pocket-Computer-FR.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3AEpoch-Game-Pocket-Computer-FR.jpg
+- jaguarcd: "Atari-Jaguar-CD-wController.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3AAtari-Jaguar-CD-wController.jpg
+- megaduck: "Mega-Duck-Handheld-FL.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3AMega-Duck-Handheld-FL.jpg
+- oricatmos: "Oric Atmos - Clean.jpg", de Kerbdog. CC0. https://commons.wikimedia.org/wiki/File%3AOric_Atmos_-_Clean.jpg
+- pc88: "NEC PC-8801 with keyboard.jpg", de phreakindee. CC0. https://commons.wikimedia.org/wiki/File%3ANEC_PC-8801_with_keyboard.jpg
+- pcfx: "NEC-PC-FX-wController-R.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3ANEC-PC-FX-wController-R.jpg
+- ps4: "PS4-Console-wDS4.png", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3APS4-Console-wDS4.png
+- scv: "Super-Cassette-Vision-wController-L.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3ASuper-Cassette-Vision-wController-L.jpg
+- sgb: "Nintendo-Super-Game-Boy.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3ANintendo-Super-Game-Boy.jpg
+- supervision: "Watara Supervision Flat.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3AWatara_Supervision_Flat.jpg
+- supracan: "Super-ACan-Console-set-h.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3ASuper-ACan-Console-set-h.jpg
+- tutor: "Tomy-Tutor-Console-1.jpg", de Evan-Amos. Domínio público. https://commons.wikimedia.org/wiki/File%3ATomy-Tutor-Console-1.jpg
+- vsmile: "V-Smile Top.JPG", de Xrobau. Domínio público. https://commons.wikimedia.org/wiki/File%3AV-Smile_Top.JPG

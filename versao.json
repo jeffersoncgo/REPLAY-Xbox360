@@ -1,11 +1,11 @@
 {
-	"date": "2026-12-31",
+	"date": "2027-01-01",
 	"replay": {
-		"version": "0.3.72",
-		"build": 84
+		"version": "0.3.75",
+		"build": 87
 	},
-	"files": 1004,
-	"bytes": 411090972,
+	"files": 1608,
+	"bytes": 605228089,
 	"emulators": [
 		{
 			"core": "3dox",
