@@ -7,7 +7,7 @@
 <p align="center"><img src="docs/img/telas/sistemas-megadrive.jpg" alt="Tela de sistemas do REPLAY" width="100%"></p>
 
 <!-- versao -->
-**Versão atual: 0.3.75** (build 87) · 37 emuladores · 01/01/2027
+**Versão atual: 0.3.77** (build 89) · 37 emuladores · 01/01/2027
 <!-- /versao -->
 
 Português · [English](README.en.md) · Site: **[replay.jcgweb.com.br](https://replay.jcgweb.com.br)**
